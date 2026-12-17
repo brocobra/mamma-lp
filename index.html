@@ -37,6 +37,7 @@
         <a href="#yasai">蓮田の野菜</a>
         <a href="#okami">女将</a>
         <a href="#annai">ご利用案内</a>
+        <a href="#contact">お問い合わせ</a>
         <a href="#tenpo">店舗情報</a>
       </nav>
     </div>
@@ -179,6 +180,62 @@
       </div>
     </section>
 
+    <!-- ===== お問い合わせ（見た目のみ。送信先は未接続） ===== -->
+    <section id="contact" class="block-sec sec-contact">
+      <div class="_head mod-inview">
+        <p class="_en">Contact</p>
+        <h2>お問い合わせ</h2>
+      </div>
+      <p class="mod-inview">ご予約、貸切のご相談、そのほかのご質問はこちらから。<span class="kari">女将が確認して、3日以内にご連絡します。</span></p>
+
+      <form class="form-contact mod-inview" action="#" method="post" onsubmit="return false;">
+        <div class="_row">
+          <p class="_label">ご用件<em>必須</em></p>
+          <div class="_radios">
+            <label><input type="radio" name="type" value="reserve" checked> ご予約</label>
+            <label><input type="radio" name="type" value="kashikiri"> 貸切のご相談</label>
+            <label><input type="radio" name="type" value="other"> そのほか</label>
+          </div>
+        </div>
+        <div class="_row">
+          <label class="_label" for="c-name">お名前<em>必須</em></label>
+          <input id="c-name" type="text" name="name" autocomplete="name" placeholder="蓮田 花子">
+        </div>
+        <div class="_row">
+          <label class="_label" for="c-mail">メールアドレス<em>必須</em></label>
+          <input id="c-mail" type="email" name="email" autocomplete="email" inputmode="email" placeholder="hanako@example.jp">
+        </div>
+        <div class="_row">
+          <label class="_label" for="c-tel">お電話番号</label>
+          <input id="c-tel" type="tel" name="tel" autocomplete="tel" inputmode="tel" placeholder="090-0000-0000">
+        </div>
+        <div class="_row _half">
+          <div>
+            <label class="_label" for="c-date">ご希望日</label>
+            <input id="c-date" type="date" name="date">
+          </div>
+          <div>
+            <label class="_label" for="c-num">人数</label>
+            <select id="c-num" name="num">
+              <option value="">選択</option>
+              <option>1名</option><option>2名</option><option>3名</option><option>4名</option>
+              <option>5名</option><option>6名</option><option>7名</option><option>8名以上</option>
+            </select>
+          </div>
+        </div>
+        <div class="_row">
+          <label class="_label" for="c-intro">ご紹介者のお名前</label>
+          <input id="c-intro" type="text" name="introducer" placeholder="初めての方はご記入ください">
+        </div>
+        <div class="_row">
+          <label class="_label" for="c-msg">お問い合わせ内容</label>
+          <textarea id="c-msg" name="message" rows="6" placeholder="苦手な食材、アレルギーなどもこちらへ"></textarea>
+        </div>
+        <label class="_agree"><input type="checkbox" name="agree"> 入力した内容を、ご連絡のためだけに使うことに同意します</label>
+        <button type="submit" class="_submit">送信する</button>
+      </form>
+    </section>
+
     <!-- ===== 店舗情報 ===== -->
     <section id="tenpo" class="block-sec sec-tenpo js-stage-last">
       <div class="_head mod-inview">
@@ -190,7 +247,7 @@
         <tr><th>住所</th><td>〒349-0123<br>埼玉県蓮田市本町1-23 ヘイジー第一ビル3F</td></tr>
         <tr><th>アクセス</th><td>JR宇都宮線 蓮田駅東口から徒歩<span class="kari">1分</span></td></tr>
         <tr><th>Instagram</th><td><a href="https://www.instagram.com/mamma_members_only/" target="_blank" rel="noopener">@mamma_members_only</a></td></tr>
-        <tr><th>ご予約</th><td><span class="kari">ご予約・お問い合わせはInstagramのDMでお受けしています</span></td></tr>
+        <tr><th>ご予約</th><td><span class="kari">InstagramのDM、または<a href="#contact">お問い合わせフォーム</a>からお受けしています</span></td></tr>
       </table>
       <div class="_map">
         <iframe title="mammaの店の地図" src="https://maps.google.com/maps?q=%E5%9F%BC%E7%8E%89%E7%9C%8C%E8%93%AE%E7%94%B0%E5%B8%82%E6%9C%AC%E7%94%BA1-23&amp;z=17&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>

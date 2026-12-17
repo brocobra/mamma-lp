@@ -8,6 +8,7 @@
 確認用の試作。店主の確認が済んでいない項目は仮の値で埋め、`<span class="kari">` で囲んで薄い点線を付けている。
 確定したら値を直して `kari` を外す。全部確定したら、上部の帯（`.bar-draft`）と `<meta name="robots" content="noindex">` を消す。
 写真は点線の枠のまま（Instagram写真の転用許可待ち）。
+お問い合わせフォーム（`#contact`）は見た目のみ。`onsubmit="return false;"` で送信を止めている。送信先（Formspree等）が決まったら `action` を差し替えて外す。
 
 ## 仮で入れている値
 
